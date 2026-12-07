@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<se-lint-ignore>
+	<file path="endnotes.xhtml">
+		<ignore code="y-005">
+			<line>82</line>
+			<reason>The question mark ends the title “Shall the Fundamentalists Win?” and the comma belongs to the citation.</reason>
+		</ignore>
+	</file>
+</se-lint-ignore>
