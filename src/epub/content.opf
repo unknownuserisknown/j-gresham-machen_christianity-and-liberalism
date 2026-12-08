@@ -31,11 +31,8 @@
 		<dc:title id="title">Christianity and Liberalism</dc:title>
 		<meta property="file-as" refines="#title">Christianity and Liberalism</meta>
 		<dc:subject id="subject-1">Liberalism (Religion)</dc:subject>
-		<dc:subject id="subject-2">Modernist-fundamentalist controversy</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85076444</meta>
-		<meta property="authority" refines="#subject-2">LCSH</meta>
-		<meta property="term" refines="#subject-2">sh85086447</meta>
 		<meta property="schema:genre">Nonfiction</meta>
 		<meta property="schema:genre">Spirituality</meta>
 		<meta property="schema:abstract">A Presbyterian scholar argues that the liberal theology of the early twentieth century is not a modern form of Christianity, but a different religion altogether.</meta>
