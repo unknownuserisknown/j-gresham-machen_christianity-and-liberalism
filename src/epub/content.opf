@@ -44,7 +44,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://en.wikisource.org/wiki/Christianity_and_Liberalism</dc:source>
 		<dc:source>https://archive.org/details/christianitylibe00mach_0</dc:source>
-		<meta property="schema:wordCount">56457</meta>
+		<meta property="schema:wordCount">56456</meta>
 		<meta property="schema:educationalLevel">57.1</meta>
 		<link href="https://en.wikipedia.org/wiki/Christianity_and_Liberalism" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
