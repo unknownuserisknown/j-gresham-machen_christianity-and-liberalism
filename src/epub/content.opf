@@ -44,7 +44,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://en.wikisource.org/wiki/Christianity_and_Liberalism</dc:source>
 		<dc:source>https://archive.org/details/christianitylibe00mach_0</dc:source>
-		<meta property="schema:wordCount">56456</meta>
+		<meta property="schema:wordCount">56458	</meta>
 		<meta property="schema:educationalLevel">57.1</meta>
 		<link href="https://en.wikipedia.org/wiki/Christianity_and_Liberalism" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
@@ -59,10 +59,11 @@
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">dto</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">wpr</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="artist">Pieter Jansz. Saenredam</dc:contributor>
+		<meta property="file-as" refines="#artist">Saenredam, Pieter Jansz.</meta>
+		<meta property="schema:alternateName" refines="#artist">Pieter Janszoon Saenredam</meta>
+		<link href="https://en.wikipedia.org/wiki/Pieter_Jansz._Saenredam" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n84200371.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">Wikisource</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Wikisource</meta>
