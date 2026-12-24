@@ -59,3 +59,20 @@ blockquote[epub|type~="z3998:hymn"]{
 	margin-left: auto;
 	margin-right: auto;
 }
+
+/* Index */
+section[epub|type~="index"] ol{
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+section[epub|type~="index"] ol ol{
+	margin-left: 1em;
+}
+
+section[epub|type~="index"] li p{
+	padding-left: 1em;
+	text-align: initial;
+	text-indent: -1em;
+}

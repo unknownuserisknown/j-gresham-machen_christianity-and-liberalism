@@ -44,7 +44,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://en.wikisource.org/wiki/Christianity_and_Liberalism</dc:source>
 		<dc:source>https://archive.org/details/christianitylibe00mach_0</dc:source>
-		<meta property="schema:wordCount">56458</meta>
+		<meta property="schema:wordCount">58655</meta>
 		<meta property="schema:educationalLevel">57.1</meta>
 		<link href="https://en.wikipedia.org/wiki/Christianity_and_Liberalism" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
@@ -97,6 +97,7 @@
 		<item href="text/endnotes.xhtml" id="endnotes.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/halftitlepage.xhtml" id="halftitlepage.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+		<item href="text/index.xhtml" id="index.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/preface.xhtml" id="preface.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/titlepage.xhtml" id="titlepage.xhtml" media-type="application/xhtml+xml" properties="svg"/>
 		<item href="text/uncopyright.xhtml" id="uncopyright.xhtml" media-type="application/xhtml+xml"/>
@@ -116,6 +117,7 @@
 		<itemref idref="chapter-6.xhtml"/>
 		<itemref idref="chapter-7.xhtml"/>
 		<itemref idref="endnotes.xhtml"/>
+		<itemref idref="index.xhtml"/>
 		<itemref idref="colophon.xhtml"/>
 		<itemref idref="uncopyright.xhtml"/>
 	</spine>
