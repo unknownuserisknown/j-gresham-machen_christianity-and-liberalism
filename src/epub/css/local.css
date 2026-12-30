@@ -30,6 +30,10 @@ section[epub|type~="dedication"] > *{
 }
 /* End centered dedications */
 
+section[epub|type~="dedication"] p{
+	text-indent: 0;
+}
+
 [epub|type~="z3998:hymn"] p{
 	text-align: initial;
 	text-indent: 0;
