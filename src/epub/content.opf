@@ -30,52 +30,47 @@
 		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
 		<dc:title id="title">Christianity and Liberalism</dc:title>
 		<meta property="file-as" refines="#title">Christianity and Liberalism</meta>
-		<dc:subject id="subject-1">SUBJECT_1</dc:subject>
-		<dc:subject id="subject-2">SUBJECT_2</dc:subject>
+		<dc:subject id="subject-1">Liberalism (Religion)</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
-		<meta property="term" refines="#subject-1">SUBJECT_1_LCSH_ID</meta>
-		<meta property="authority" refines="#subject-2">LCSH</meta>
-		<meta property="term" refines="#subject-2">SUBJECT_2_LCSH_ID</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="term" refines="#subject-1">sh85076444</meta>
+		<meta property="schema:genre">Nonfiction</meta>
+		<meta property="schema:genre">Spirituality</meta>
+		<meta property="schema:abstract">J. Gresham Machen argues that twentieth-century liberal theology, with its attempt to adapt Christianity to the modern era, is really an entirely different religion.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;&lt;i&gt;Christianity and Liberalism&lt;/i&gt; appeared in 1923 when the Presbyterian Church in the U.S.A. was in the middle of a significant conflict known as the modernist-fundamentalist controversy. &lt;a href="https://standardebooks.org/ebooks/j-gresham-machen"&gt;J. Gresham Machen&lt;/a&gt;, then Assistant Professor of New Testament Literature and Exegesis at Princeton Theological Seminary, argued that the liberal theology which had become increasingly embedded in Presbyterian pulpits was not a modernized version of Christianity at all, but “a totally diverse type of religious belief” that borrowed Christian vocabulary.&lt;/p&gt;
+			&lt;p&gt;Machen demonstrates his argument over several chapters devoted to Christian doctrine, God and man, the Bible, the person and work of Christ, the doctrine of salvation, and the Church. He compares the traditional orthodox understanding of each topic with the liberal view, revealing the deep differences between these perspectives.&lt;/p&gt;
+			&lt;p&gt;&lt;i&gt;Christianity and Liberalism&lt;/i&gt; is widely regarded as a pivotal work of American Protestantism. As a result of the modernist-fundamentalist controversy, Machen founded the Independent Board for Presbyterian Foreign Missions and Westminster Theological Seminary. He was instrumental in the formation of the Orthodox Presbyterian Church, which was officially organized on June 11, 1936, as a “true continuing Presbyterian church.” Machen was elected the first moderator of the new denomination’s General Assembly. He died on January 1, 1937, in Bismarck, North Dakota, having traveled there to support and encourage several small churches that had joined the new denomination.&lt;/p&gt;
 		</dc:description>
-		<dc:language>LANG</dc:language>
-		<dc:source>TRANSCRIPTION_URL</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
+		<dc:language>en-US</dc:language>
+		<dc:source>https://en.wikisource.org/wiki/Christianity_and_Liberalism</dc:source>
+		<dc:source>https://archive.org/details/christianitylibe00mach_0</dc:source>
+		<meta property="schema:wordCount">56453</meta>
+		<meta property="schema:educationalLevel">57.1</meta>
 		<link href="https://en.wikipedia.org/wiki/Christianity_and_Liberalism" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/j-gresham-machen_christianity-and-liberalism" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">J. Gresham Machen</dc:creator>
 		<meta property="file-as" refines="#author">Machen, J. Gresham</meta>
-		<meta property="schema:alternateName" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="schema:alternateName" refines="#author">John Gresham Machen</meta>
 		<link href="https://en.wikipedia.org/wiki/J._Gresham_Machen" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n81018847.html" refines="#author" rel="schema:sameAs"/>
+		<meta property="role" refines="#author" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<meta property="role" refines="#author" scheme="marc:relators">dto</meta>
+		<meta property="role" refines="#author" scheme="marc:relators">wpr</meta>
+		<dc:contributor id="artist">Pieter Jansz. Saenredam</dc:contributor>
+		<meta property="file-as" refines="#artist">Saenredam, Pieter Jansz.</meta>
+		<meta property="schema:alternateName" refines="#artist">Pieter Janszoon Saenredam</meta>
+		<link href="https://en.wikipedia.org/wiki/Pieter_Jansz._Saenredam" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n84200371.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<link href="TRANSCRIBER_1_URL" refines="#transcriber-1" rel="schema:url"/>
+		<dc:contributor id="transcriber-1">Wikisource</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Wikisource</meta>
+		<link href="https://en.wikisource.org/" refines="#transcriber-1" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
-		<link href="TRANSCRIBER_2_URL" refines="#transcriber-2" rel="schema:url"/>
-		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
-		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
-		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<dc:contributor id="producer-1">Christopher Drew</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Drew, Christopher</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
